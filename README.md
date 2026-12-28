@@ -4,9 +4,9 @@
 
 Application Windows gratuite pour Rocket League, par **Mortyde** : tes stats de session, le rang des joueurs de ta partie et ceux que tu as déjà croisés, directement en jeu.
 
-## [⬇️ Télécharger RL Trackyde 1.0.1](https://github.com/mortyde/RL-Trackyde/raw/main/RLTrackyde_Installation_1.0.1.exe)
+## [⬇️ Télécharger RL Trackyde 1.0.3](https://github.com/mortyde/RL-Trackyde/raw/main/RLTrackyde_Installation_1.0.3.exe)
 
-Pour Windows, 9 Mo. Le téléchargement démarre dès que tu cliques. C'est le même fichier que sur le [Discord](https://discord.gg/w9BPGzyuyC).
+Pour Windows, 9 Mo. Le téléchargement démarre dès que tu cliques.
 
 ![Une partie suivie dans RL Trackyde, avec des joueurs d'exemple](images/suivi.png)
 
@@ -28,6 +28,12 @@ Pour Windows, 9 Mo. Le téléchargement démarre dès que tu cliques. C'est le m
 
 </details>
 
+## Mises à jour
+
+À partir de la version 1.0.3, l'application se met à jour toute seule : elle regarde sur cette page s'il y a une nouvelle version, vérifie que le fichier vient bien de moi, puis l'installe quand Rocket League est fermé. Tu peux couper ce réglage dans Réglages, onglet Général.
+
+Tu as une version plus ancienne ? Installe celle-ci par-dessus, une dernière fois à la main. Tes réglages et tes stats sont gardés.
+
 ## Pourquoi Windows affiche une alerte
 
 L'application n'est pas signée : un certificat est payant, et RL Trackyde est gratuit. Windows prévient donc que l'éditeur est inconnu. Cela ne veut pas dire qu'il a trouvé un virus.
@@ -36,8 +42,8 @@ Si Windows ou ton antivirus bloque le fichier sans proposer « Exécuter quand m
 
 ## Vérifier le fichier avant de l'ouvrir
 
-- **Avec des antivirus :** [l'analyse VirusTotal de la version 1.0.1](https://www.virustotal.com/gui/file/ee48f5e3594e750b277226c2f8f86fe8ad3ff2d1e3616b97c2f62715b85d90f3) montre le résultat de 67 antivirus. Le 28 décembre 2026, 65 n'ont rien détecté, dont Microsoft, Kaspersky, ESET et Malwarebytes. Deux l'ont signalée, Trapmine et Zillya, sans doute à tort : l'application est récente et n'est pas signée.
-- **Avec son empreinte :** dans PowerShell, `Get-FileHash` suivi du chemin du fichier doit donner cette empreinte SHA-256 : `ee48f5e3594e750b277226c2f8f86fe8ad3ff2d1e3616b97c2f62715b85d90f3`.
+- **Avec des antivirus :** dépose le fichier sur [VirusTotal](https://www.virustotal.com/gui/home/upload), qui le fait analyser par une soixantaine d'antivirus. Pour la [version 1.0.1](https://www.virustotal.com/gui/file/ee48f5e3594e750b277226c2f8f86fe8ad3ff2d1e3616b97c2f62715b85d90f3), le 28 décembre 2026, 65 sur 67 n'avaient rien détecté, dont Microsoft, Kaspersky, ESET et Malwarebytes. Deux l'avaient signalée, Trapmine et Zillya, sans doute à tort : l'application est récente et n'est pas signée.
+- **Avec son empreinte :** dans PowerShell, `Get-FileHash` suivi du chemin du fichier doit donner cette empreinte SHA-256 pour la version 1.0.3 : `07676c4d5ee7aba4a4df010e92d8c53579d961e129696b0bfb11a18c91b78725`.
 
 ## Ce que l'application fait, et ne fait pas
 
