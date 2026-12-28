@@ -1,0 +1,18 @@
+RL Trackyde
+© 2026 Mortyde. Tous droits réservés.
+
+RL Trackyde est gratuit. Tu peux l'installer et l'utiliser pour ton usage personnel.
+
+Sans l'accord écrit de Mortyde, il est interdit :
+- de le redistribuer, de le vendre ou de le publier ailleurs, modifié ou non ;
+- de le modifier ou d'en tirer une autre application ;
+- de le décompiler ou d'en extraire le code, sauf dans les cas où la loi l'autorise ;
+- d'utiliser le nom ou le logo RL Trackyde.
+
+L'appli est fournie telle quelle, sans garantie.
+
+Éléments qui n'appartiennent pas à Mortyde :
+- Rocket League et les logos des rangs : © Epic Games, Inc. RL Trackyde n'est ni affilié à
+  Epic Games ni approuvé par Epic Games.
+- Les logos des plateformes appartiennent à leurs propriétaires.
+- Python et ses bibliothèques, dans le dossier « python », gardent leurs propres licences.
