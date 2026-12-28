@@ -4,9 +4,9 @@
 
 Application Windows gratuite pour Rocket League, par **Mortyde** : tes stats de session, le rang des joueurs de ta partie et ceux que tu as déjà croisés, directement en jeu.
 
-## [⬇️ Télécharger la dernière version](https://github.com/mortyde/RL-Trackyde/releases/latest)
+## [⬇️ Télécharger RL Trackyde 1.0.1](https://github.com/mortyde/RL-Trackyde/raw/main/RLTrackyde_Installation_1.0.1.exe)
 
-Prends le fichier `RLTrackyde_Installation_….exe`. Les fichiers « Source code » ajoutés automatiquement par GitHub ne contiennent que cette page.
+Pour Windows, 9 Mo. Le téléchargement démarre dès que tu cliques. C'est le même fichier que sur le [Discord](https://discord.gg/w9BPGzyuyC).
 
 ![Une partie suivie dans RL Trackyde, avec des joueurs d'exemple](images/suivi.png)
 
@@ -37,7 +37,7 @@ Si Windows ou ton antivirus bloque le fichier sans proposer « Exécuter quand m
 ## Vérifier le fichier avant de l'ouvrir
 
 - **Avec des antivirus :** [l'analyse VirusTotal de la version 1.0.1](https://www.virustotal.com/gui/file/ee48f5e3594e750b277226c2f8f86fe8ad3ff2d1e3616b97c2f62715b85d90f3) montre le résultat de 67 antivirus. Le 28 décembre 2026, 65 n'ont rien détecté, dont Microsoft, Kaspersky, ESET et Malwarebytes. Deux l'ont signalée, Trapmine et Zillya, sans doute à tort : l'application est récente et n'est pas signée.
-- **Avec son empreinte :** chaque version indique son empreinte SHA-256. Dans PowerShell, `Get-FileHash` suivi du chemin du fichier doit donner la même.
+- **Avec son empreinte :** dans PowerShell, `Get-FileHash` suivi du chemin du fichier doit donner cette empreinte SHA-256 : `ee48f5e3594e750b277226c2f8f86fe8ad3ff2d1e3616b97c2f62715b85d90f3`.
 
 ## Ce que l'application fait, et ne fait pas
 
