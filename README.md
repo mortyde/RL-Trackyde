@@ -4,13 +4,23 @@
 
 Application Windows gratuite pour Rocket League, par **Mortyde** : tes stats de session, le rang des joueurs de ta partie et ceux que tu as déjà croisés, directement en jeu.
 
-## [⬇️ Télécharger RL Trackyde 1.1.0](https://github.com/mortyde/RL-Trackyde/raw/main/RLTrackyde_Installation_1.1.0.exe)
+## [⬇️ Télécharger RL Trackyde 1.2.0](https://github.com/mortyde/RL-Trackyde/raw/main/RLTrackyde_Installation_1.2.0.exe)
 
 Pour Windows, 9 Mo. Le téléchargement démarre dès que tu cliques.
 
 **En 11 langues** 🌍 English, Français, Deutsch, Español, Italiano, Português, Nederlands, Polski, Română, Русский, Українська. L'application prend la langue de Windows, et tu peux la changer dans Réglages, onglet Général. *The app follows your Windows language; you can change it in Settings, General.*
 
 ![Une partie suivie dans RL Trackyde, avec des joueurs d'exemple](images/suivi.png)
+
+## Nouveau dans la 1.2.0 : l'onglet Analyse
+
+- **Tes résultats** par coéquipier, par jour et par heure, et tes moyennes par match.
+- **Ton jeu** : engagements, boost et carte des buts, relevés pendant tes matchs.
+- **Entraînement aux engagements** (bêta) : ton temps jusqu'au ballon à chaque essai, et des conseils pour le speed flip si tu joues à la manette.
+- **Objectif de session et rappel de pause**, à activer si tu veux.
+- **Une image à partager** et un export de tes matchs en CSV, pour Excel.
+
+![L'onglet Analyse, avec des matchs d'exemple](images/analyse.png)
 
 ## Installer
 
@@ -45,7 +55,7 @@ Si Windows ou ton antivirus bloque le fichier sans proposer « Exécuter quand m
 ## Vérifier le fichier avant de l'ouvrir
 
 - **Avec des antivirus :** dépose le fichier sur [VirusTotal](https://www.virustotal.com/gui/home/upload), qui le fait analyser par une soixantaine d'antivirus. Pour la [version 1.0.1](https://www.virustotal.com/gui/file/ee48f5e3594e750b277226c2f8f86fe8ad3ff2d1e3616b97c2f62715b85d90f3), le 28 décembre 2026, 65 sur 67 n'avaient rien détecté, dont Microsoft, Kaspersky, ESET et Malwarebytes. Deux l'avaient signalée, Trapmine et Zillya, sans doute à tort : l'application est récente et n'est pas signée.
-- **Avec son empreinte :** dans PowerShell, `Get-FileHash` suivi du chemin du fichier doit donner cette empreinte SHA-256 pour la version 1.1.0 : `e80206bc45ce2fe8817e1bddc3a611318b03ce479eadb08fee25be59de82ab7f`.
+- **Avec son empreinte :** dans PowerShell, `Get-FileHash` suivi du chemin du fichier doit donner cette empreinte SHA-256 pour la version 1.2.0 : `0d66d28c0d6500e5a970e9e14bce95250c9d254fa7ee1a0500528267a56a59c3`.
 
 ## Ce que l'application fait, et ne fait pas
 
