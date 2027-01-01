@@ -4,7 +4,7 @@
 
 Application Windows gratuite pour Rocket League, par **Mortyde** : tes stats de session, le rang des joueurs de ta partie et ceux que tu as déjà croisés, directement en jeu.
 
-## [⬇️ Télécharger RL Trackyde 1.2.0](https://github.com/mortyde/RL-Trackyde/raw/main/RLTrackyde_Installation_1.2.0.exe)
+## [⬇️ Télécharger RL Trackyde 1.2.0](https://github.com/mortyde/RL-Trackyde/releases/download/v1.2.0/RLTrackyde_Installation_1.2.0.exe)
 
 Pour Windows, 9 Mo. Le téléchargement démarre dès que tu cliques.
 
